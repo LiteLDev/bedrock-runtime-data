@@ -14,6 +14,9 @@ tags = []
 side = "server"
 platform = "win-x64"
 
+[variants."".deps]
+"@library" = "*"
+
 [[variants."".assets]]
 type = "zip"
 urls = [
